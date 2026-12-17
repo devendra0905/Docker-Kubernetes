@@ -1,0 +1,9 @@
+# kubectl get nodes
+# kubectl get pods
+# kubectl get deployments
+# yaml file apply command: kubectl apply -f pod.yaml -f deployment.yaml
+# dry run pod.yaml command: kubectl run nginx-pod --image=nginx:1.27 --port=80 --dry-run=client -o yaml > pod.yaml
+# dry run deployment.yaml command: kubectl create deployment nginx-deploy --image=nginx:1.27 --replicas=2 --port=80 --dry-run=client -o yaml > deployment.yaml
+# node delete command: kubectl delete node <node-1-name> <node-2-name> <node-3-name>
+# 
+#
