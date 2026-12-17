@@ -1,0 +1,4 @@
+# dry run command for pod.yaml: kubectl run nginx-pod --image=nginx:1.27 --port=80 --dry-run=client -o yaml > pod.yaml
+# dry run command for deployment.yaml kubectl create deployment nginx-deploy --image=nginx:1.27 --replicas=2 --port=80 --dry-run=client -o yaml > deployment.yaml
+
+
