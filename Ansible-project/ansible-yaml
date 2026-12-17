@@ -1,8 +1,0 @@
-- name: Install Apache Server
-hosts: all
-become:
-    - name: Install httpd
-      yum:
-         name:
-             - httpd
-        state: present
