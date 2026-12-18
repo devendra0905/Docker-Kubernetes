@@ -1,2 +1,2 @@
-# kubernetes-labs
-Creating a Kubernetes repo, it contains all the kubernetes main component yaml files
+# docker-kubernetes-labs
+Docker and Kubernetes practice repository covering container commands, Pod/manifest YAML files, definitions, and lab notes.
