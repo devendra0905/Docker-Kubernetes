@@ -1,12 +1,14 @@
-apiVersion: v1
-kind: Pod
-metadata:
-  name: nginx-pod
-  labels:
-    app: nginx-pod
-spec:
-  containers:
-    - name: nginx
-      image: nginx:latest
-      ports:
-        - containerPort: 80
+apiVersion: v1               # 1. Kubernetes API version
+kind: Pod                    # 2. Type of object (Pod)
+metadata:                    # 3. Metadata of the object
+  name: nginx-pod            # 4. Name of the Pod
+  labels:                    # 5. Labels (key-value pairs)
+    app: ngin-podx           # 6. Label key
+spec:                        # 7. Specification of the Pod
+  containers:                # 8. List of containers in the Pod
+    - name: nginx-container  # 9. Name of the container
+      image: nginx:latest    # 10. Docker image to use
+      ports:                 # 11. Ports configuration
+        - containerPort: 80  # 12. Port exposed by container
+---
+# Pod is the smallest deployable unit of computing that we can create and manage in Kubernetes. A Pod can contain a single container or multiple containers.
