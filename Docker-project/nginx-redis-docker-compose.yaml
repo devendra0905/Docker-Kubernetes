@@ -5,9 +5,9 @@ services:
     image: nginx:1.27
     container_name: my-nginx
     ports:
-      - "8080:80"                # Host port 8080 -> Container port 80
+      - "8081:80"                # Host port 8081 -> Container port 80
     volumes:
-      - ./html:/usr/share/nginx/html:ro   # Mount local HTML folder (read-only)
+      - /root/nginx-docker-compose:/usr/share/nginx/html:ro   # Folder spelling match kar lein
     environment:
       - APP_ENV=production
     restart: unless-stopped      # Auto-restart container if it crashes
