@@ -1,0 +1,38 @@
+# Docker Compose YAML Example (Nginx Web Server + Redis)
+services:
+  # 1. Web Server Container (Nginx)
+  web:
+    image: nginx:1.27
+    container_name: my-nginx
+    ports:
+      - "8081:80"                # Host port 8081 -> Container port 80
+    volumes:
+      - /root/nginx-docker-compose:/usr/share/nginx/html:ro   # Folder spelling match kar lein
+    environment:
+      - APP_ENV=production
+    restart: unless-stopped      # Auto-restart container if it crashes
+    depends_on:
+      - cache
+    networks:
+      - app-network
+
+  # 2. Cache Container (Redis)
+  cache:
+    image: redis:7-alpine
+    container_name: my-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data         # Named volume for persistent data
+    restart: unless-stopped
+    networks:
+      - app-network
+
+# Persistent Volume
+volumes:
+  redis-data:
+
+# Custom Bridge Network (containers can talk using service name e.g. 'cache')
+networks:
+  app-network:
+    driver: bridge
