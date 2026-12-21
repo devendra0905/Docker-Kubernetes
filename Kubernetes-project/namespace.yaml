@@ -1,4 +1,0 @@
-apiVersion: v1            # 1. API version
-kind: Namespace           # 2. Type: Namespace
-metadata:                 # 3. Metadata
-  name: nginx-namespace   # 4. Namespace name

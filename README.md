@@ -1,2 +1,10 @@
-# docker-kubernetes-labs
-Docker and Kubernetes practice repository covering container commands, Pod/manifest YAML files, definitions, and lab notes.
+# Release Notes
+
+-----
+19 December 2026
+
+-----
+17 December 2026
+
+for any query, please contact to:
+singh.devops2107@gmail.com
