@@ -1,0 +1,8 @@
+apiVersion: v1            # 1. API version
+kind: ConfigMap           # 2. Type: ConfigMap
+metadata:                 # 3. Metadata
+  name: app-config        # 4. ConfigMap name
+data:                     # 5. Key-value data
+  APP_NAME: "MyApp"       # 6. Config key APP_NAME
+  APP_ENV: "Production"   # 7. Config key APP_ENV
+  LOG_LEVEL: "INFO"       # 8. Config key LOG_LEVEL
