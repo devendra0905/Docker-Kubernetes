@@ -4,7 +4,9 @@
 
 **Date** - **23 December 2026**
 
-- Added central workflow for gh-pages and central repo template.
+- Initial standardized repository setup.
+- Pre-configured centralized GitHub Actions workflows (gh-pages, Lint, Security Scan).
+- Configured standard branch structure (`master`, `release`) and automated GitHub Pages deployment.
 
 ---
 
