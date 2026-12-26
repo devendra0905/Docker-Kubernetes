@@ -4,9 +4,9 @@
 
 **Date** - **23 December 2026**
 
-- Initial standardized repository setup.
-- Pre-configured centralized GitHub Actions workflows (gh-pages, Lint, Security Scan).
-- Configured standard branch structure (`master`, `release`) and automated GitHub Pages deployment.
+- Initialized repository with standardized template files and documentation.
+- Configured standard branches (`master`, `release`) and automated GitHub Pages deployment.
+- Pre-configured centralized, reusable GitHub Actions workflows connected to `CentralGitHubWorkflow`.
 
 ---
 
