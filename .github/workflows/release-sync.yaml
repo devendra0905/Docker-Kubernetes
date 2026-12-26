@@ -1,0 +1,14 @@
+name: Release Sync
+
+on:
+  push:
+    branches:
+      - master
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  call-release-sync:
+    uses: devendra0905/CentralGitHubWorkflow/.github/workflows/central-release-sync.yaml@master
