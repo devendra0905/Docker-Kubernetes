@@ -4,7 +4,7 @@ Docker and Kubernetes practice repository covering container commands, Docker Co
 
 ## Repository Structure
 
-- **`.github/workflows/`** — Centralized CI/CD workflows (`central-gh-pages.yaml`, `lint.yaml`, `security-scan.yaml`)
+- `.github/` — Centralized configuration and reusable GitHub Actions workflows connected to `CentralGitHubWorkflow`.
 - **`Docker-project/`** — Docker & Compose labs
   - `docker-and-compose-commands.md` — Everyday Docker and Docker Compose commands reference
   - `nginx-redis-docker-compose...` — Multi-container Nginx and Redis Compose setup
